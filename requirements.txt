@@ -1,0 +1,8 @@
+gradio==6.33.0
+numpy==2.5.3
+onnxruntime==1.29.0
+open_clip_torch==4.3.0
+opencv-python-headless==5.0.0.93
+pillow
+rapidocr==3.10.1
+torch==2.15.0
